@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমার বাতাশির জন্য</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <div class="logo">❤️</div>
+            <div>
+                <h1>আমার বাতাশির জন্য 🌹</h1>
+                <p class="lead">প্রতিটা অধ্যায়ে তোমাকে নিয়ে ছোট ছোট স্মৃতি। ক্লিক করো আর দেখো—</p>
+            </div>
+        </header>
+
+        <div class="grid" id="chapters">
+            <div class="card" data-idx="0">
+                <h3>Chapter 1 — প্রথম দেখা</h3>
+                <p>যেদিন তোমাকে দেখেছিলাম, সে দিনটা আমার জীবনের বদলে দিয়েছে।</p>
+            </div>
+
+            <div class="card" data-idx="1">
+                <h3>Chapter 2 — প্রথম কথা</h3>
+                <p>তোমার কণ্ঠে একটা গান ছিল — আমি হারিয়েই গিয়েছিলাম সেই সুরে।</p>
+            </div>
+
+            <div class="card" data-idx="2">
+                <h3>Chapter 3 — ছোট ছোট ভালোবাসা</h3>
+                <p>তোমার হাসিই আমার পুরস্কার ছিল, প্রিয়তমা।</p>
+            </div>
+
+            <div class="card" data-idx="3">
+                <h3>Chapter 4 — একান্ত মুহূর্ত</h3>
+                <p>তুমি, আমি আর চুপচাপ আকাশ — ভালোবাসার নিঃশব্দ গল্প।</p>
+            </div>
+
+            <div class="card" data-idx="4">
+                <h3>Final — For Batashi</h3>
+                <p>সবশেষে — তুমি ছাড়া সব কিছুই অসম্পূর্ণ।</p>
+            </div>
+        </div>
+
+        <footer>Made with ❤️ by Khairul Kabir &copy; 2025 — Click any chapter to open the story</footer>
+    </div>
+
+    <!-- overlay modal -->
+    <div class="overlay" id="overlay">
+        <div class="modal">
+            <button class="close" id="closeBtn">✕</button>
+            <div class="story" id="story">...</div>
+            <div class="controls">
+                <button class="ghost" id="prevBtn">Prev</button>
+                <button class="ghost" id="nextBtn">Next</button>
+                <button class="btn" id="loveBtn">I Love You</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- background audio -->
+    <audio id="bgMusic" loop>
+        <source src="mp3/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- decorative hearts -->
+    <div class="hearts" id="hearts"></div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
